@@ -1,0 +1,13 @@
+[versions]
+essentialsx = "2.19.7"
+paper = "1.19.2-R0.1-SNAPSHOT"
+
+# gradle plugins
+gradle-plugins = "2.0.0-beta.3"
+
+[libraries]
+platform-paper = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+essentialsx = { module = "net.essentialsx:EssentialsX", version.ref = "essentialsx" }
+
+[plugins]
+paperPlugin = { id = "dev.siroshun.gradle.plugins.paper-plugin", version.ref = "gradle-plugins" }
