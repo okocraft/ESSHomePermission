@@ -1,6 +1,6 @@
 name: "ESSHomePermission"
 version: "1.0.0-SNAPSHOT"
-api-version: "1.19"
+api-version: "26.1"
 main: "net.okocraft.esshomepermission.ESSHomePermissionPlugin"
 folia-supported: true
 author: "LazyGon"

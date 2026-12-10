@@ -1,17 +1,17 @@
 package net.okocraft.esshomepermission;
 
 import com.earth2me.essentials.Essentials;
-import com.earth2me.essentials.I18n;
 import com.earth2me.essentials.User;
 import com.earth2me.essentials.utils.StringUtil;
-import java.util.List;
-import java.util.Set;
 import net.ess3.api.ISettings;
 import net.ess3.api.events.UserTeleportHomeEvent;
 import org.bukkit.ChatColor;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.plugin.java.JavaPlugin;
+
+import java.util.List;
+import java.util.Set;
 
 public class ESSHomePermissionPlugin extends JavaPlugin implements Listener {
 
@@ -43,7 +43,7 @@ public class ESSHomePermissionPlugin extends JavaPlugin implements Listener {
                 homes.set(i, ChatColor.STRIKETHROUGH + homes.get(i));
             }
         }
-        user.sendMessage(I18n.tl("homes", StringUtil.joinList(homes), homes.size(), availableIndex + 1));
+        user.sendTl("homes", StringUtil.joinList(homes), homes.size(), availableIndex + 1);
     }
 
     private int getAvailableHomeLimit(final User user) {

@@ -52,3 +52,9 @@ hs_err_pid*
 .project
 .vscode/
 .idea/
+### Gradle ###
+.gradle
+**/build/
+!src/**/build/
+!gradle-wrapper.jar
+/run
