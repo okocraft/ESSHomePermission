@@ -1,7 +1,6 @@
 package net.okocraft.esshomepermission;
 
 import com.earth2me.essentials.Essentials;
-import com.earth2me.essentials.I18n;
 import com.earth2me.essentials.User;
 import com.earth2me.essentials.utils.StringUtil;
 import net.ess3.api.ISettings;
@@ -44,7 +43,7 @@ public class ESSHomePermissionPlugin extends JavaPlugin implements Listener {
                 homes.set(i, ChatColor.STRIKETHROUGH + homes.get(i));
             }
         }
-        user.sendMessage(I18n.tl("homes", StringUtil.joinList(homes), homes.size(), availableIndex + 1));
+        user.sendTl("homes", StringUtil.joinList(homes), homes.size(), availableIndex + 1);
     }
 
     private int getAvailableHomeLimit(final User user) {

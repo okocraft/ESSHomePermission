@@ -1,6 +1,6 @@
 [versions]
-essentialsx = "2.19.7"
-paper = "1.19.2-R0.1-SNAPSHOT"
+essentialsx = "2.21.2"
+paper = "26.3.build.257-stable"
 
 # gradle plugins
 gradle-plugins = "2.0.0-beta.3"
